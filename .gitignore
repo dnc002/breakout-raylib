@@ -1,0 +1,9 @@
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+Debug/
+Release/
+x64/
+build/
+.vs/
